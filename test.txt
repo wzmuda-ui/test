@@ -1,1 +1,14 @@
-nhsxxxxxxxx bczzzzzzzzzzzzzzzzzI
+*test.txt*  Test help file
+
+TEST HELP FILE                                     *test-help*
+
+This is a custom Vim help file.
+
+USAGE                                             *test-usage*
+
+Open this help topic with:
+
+  :help test.txt
+  :help test-help
+
+ vim:tw=78:ts=8:noet:ft=help:norl:
